@@ -127,16 +127,6 @@ require("lazy").setup({
 		{ "cocopon/pgmnt.vim", lazy = true },
 		{ "cocopon/iceberg.vim" },
 		{
-			"monkoose/neocodeium",
-			enabled = local_config.enable_private_plugins == true,
-			event = "VeryLazy",
-			config = function()
-				local neocodeium = require("neocodeium")
-				neocodeium.setup()
-				vim.keymap.set("i", "<A-f>", neocodeium.accept)
-			end,
-		},
-		{
 			"noir4y/comment-translate.nvim",
 			dependencies = {
 				"nvim-lua/plenary.nvim",
@@ -170,7 +160,7 @@ require("lazy").setup({
 				-- insert_at_start = true,
 				-- …etc.
 			},
-			version = "^1.0.0", -- optional: only update when a new 1.x version is released
+			-- version = "^1.0.0", -- optional: only update when a new 1.x version is released
 		},
 		{
 			"nvim-lualine/lualine.nvim",
