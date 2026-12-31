@@ -54,8 +54,7 @@ require("lazy").setup({
 				vim.o.foldenable = true
 
 				-- setupの引数を空にし、デフォルト動作（LSP -> Treesitter -> Indent）に任せる
-				require("ufo").setup({
-				})
+				require("ufo").setup({})
 			end,
 
 			-- 2. キーマップ（lazy.nvimの機能を使い、ロードタイミングのエラーを回避）
@@ -291,16 +290,6 @@ require("lazy").setup({
 				end,
 			},
 		},
-
-		-- ref [Neovimにeskk.vimをインストールする](https://zenn.dev/laddge/articles/9f12f362171159)
-		{
-			"vim-skk/eskk.vim",
-			event = "VeryLazy",
-			config = function()
-				vim.g["eskk#large_dictionary"] =
-					{ path = "~/AppData/Local/nvim/SKK-JISYO.L", sorted = 1, encoding = "euc-jp" }
-			end,
-		},
 		{ "neovim/nvim-lspconfig", event = "VeryLazy" },
 		{ "tyru/open-browser.vim", event = "VeryLazy" },
 		{
@@ -428,7 +417,6 @@ vim.lsp.config("lua_ls", {
 	},
 })
 vim.lsp.enable("lua_ls")
-vim.lsp.enable("denols")
 vim.lsp.enable("nushell")
 
 -- WSL環境でのみクリップボード設定を有効にする

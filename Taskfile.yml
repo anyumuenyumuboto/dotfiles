@@ -15,8 +15,14 @@ tasks:
   install_tools:
     cmds:
       - scoop import my-scoop-packages.json
+      - scoop cleanup --cache --all
       - choco install font-hackgen
       - choco install font-hackgen-nerd
+  setting_tools:
+    # RedirectionGuard に引っかからないようにするため
+    cmds:
+      - scoop config no_junction true
+      - scoop reset *
   install_chocolatey:
     cmds:
       - Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))

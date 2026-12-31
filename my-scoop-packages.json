@@ -3,28 +3,28 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-19T17:23:38+09:00",
-            "Manifests": 1760
+            "Updated": "2026-12-31T13:26:06+09:00",
+            "Manifests": 1774
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-19T17:23:34+09:00",
-            "Manifests": 2484
+            "Updated": "2026-12-31T13:25:55+09:00",
+            "Manifests": 2486
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-19T14:28:18+09:00",
-            "Manifests": 651
+            "Updated": "2026-12-31T07:15:12+09:00",
+            "Manifests": 653
         }
     ],
     "apps": [
         {
             "Name": "7zip",
-            "Version": "26.06",
+            "Version": "26.07",
             "Source": "main",
-            "Updated": "2026-11-15T21:24:29.2822164+09:00",
+            "Updated": "2026-12-31T15:43:37.1949943+09:00",
             "Info": ""
         },
         {
@@ -50,16 +50,16 @@
         },
         {
             "Name": "chezmoi",
-            "Version": "2.75.0",
+            "Version": "2.75.1",
             "Source": "main",
-            "Updated": "2026-12-12T17:24:32.2735327+09:00",
+            "Updated": "2026-12-31T15:43:39.9212275+09:00",
             "Info": ""
         },
         {
             "Name": "codex",
-            "Version": "0.179.0",
+            "Version": "0.180.0",
             "Source": "main",
-            "Updated": "2026-12-19T21:24:52.8560801+09:00",
+            "Updated": "2026-12-31T15:43:54.1657157+09:00",
             "Info": ""
         },
         {
@@ -85,9 +85,9 @@
         },
         {
             "Name": "fzf",
-            "Version": "0.76.0",
+            "Version": "0.77.0",
             "Source": "main",
-            "Updated": "2026-12-19T21:24:54.2552725+09:00",
+            "Updated": "2026-12-31T15:43:56.0387834+09:00",
             "Info": ""
         },
         {
@@ -120,9 +120,9 @@
         },
         {
             "Name": "imagemagick",
-            "Version": "7.1.2-38",
+            "Version": "7.1.2-39",
             "Source": "main",
-            "Updated": "2026-12-19T21:25:04.2063435+09:00",
+            "Updated": "2026-12-31T15:44:02.9831749+09:00",
             "Info": ""
         },
         {
@@ -155,9 +155,9 @@
         },
         {
             "Name": "lazygit",
-            "Version": "0.68.0",
+            "Version": "0.69.0",
             "Source": "extras",
-            "Updated": "2026-12-19T21:25:05.6548698+09:00",
+            "Updated": "2026-12-31T15:44:04.1786707+09:00",
             "Info": ""
         },
         {
@@ -169,9 +169,9 @@
         },
         {
             "Name": "llama.cpp-sycl",
-            "Version": "b13494",
+            "Version": "b13842",
             "Source": "versions",
-            "Updated": "2026-12-19T21:25:24.6136283+09:00",
+            "Updated": "2026-12-31T15:44:19.3261993+09:00",
             "Info": ""
         },
         {
@@ -211,9 +211,9 @@
         },
         {
             "Name": "nomacs",
-            "Version": "3.22.5",
+            "Version": "3.22.6",
             "Source": "extras",
-            "Updated": "2026-11-15T21:28:50.2339781+09:00",
+            "Updated": "2026-12-31T15:44:23.3592702+09:00",
             "Info": ""
         },
         {
@@ -225,9 +225,9 @@
         },
         {
             "Name": "oh-my-pi",
-            "Version": "19.8.4",
+            "Version": "19.9.1",
             "Source": "main",
-            "Updated": "2026-12-19T21:25:50.5167202+09:00",
+            "Updated": "2026-12-31T15:44:42.2959854+09:00",
             "Info": ""
         },
         {
@@ -246,9 +246,9 @@
         },
         {
             "Name": "pi-coding-agent",
-            "Version": "1.10.0",
+            "Version": "1.12.0",
             "Source": "main",
-            "Updated": "2026-12-12T17:25:40.1755314+09:00",
+            "Updated": "2026-12-31T15:44:47.4267469+09:00",
             "Info": ""
         },
         {
@@ -281,9 +281,9 @@
         },
         {
             "Name": "starship",
-            "Version": "1.28.0",
+            "Version": "1.28.1",
             "Source": "main",
-            "Updated": "2026-12-07T18:59:24.1706596+09:00",
+            "Updated": "2026-12-31T15:44:48.7664211+09:00",
             "Info": ""
         },
         {
